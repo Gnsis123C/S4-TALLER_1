@@ -1,11 +1,274 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pagina Web</title>
+    <title>TechVision - Innovación Digital</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="./css/estilos_generales.css">
+    <link rel="stylesheet" href="./css/formulario.css">
 </head>
+
 <body>
-    
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">TechVision</a>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio">
+        <div class="hero-content">
+            <h1>Innovación Tecnológica para el Futuro</h1>
+            <p>Transformamos ideas en soluciones digitales revolucionarias. Descubre cómo la tecnología puede impulsar
+                tu negocio hacia nuevos horizontes.</p>
+            <div class="cta-buttons">
+                <a href="#servicios" class="btn btn-primary">
+                    <i class="fas fa-rocket"></i> Conocer Más
+                </a>
+                <a href="#contacto" class="btn btn-outline">
+                    <i class="fas fa-phone"></i> Contáctanos
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="servicios" class="services">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Nuestros Servicios</h2>
+                    <p>Ofrecemos soluciones tecnológicas integrales para empresas de todos los tamaños</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <i class="fas fa-code"></i>
+                        <h3>Desarrollo Web</h3>
+                        <p>Creamos sitios web modernos, responsivos y optimizados para SEO. Utilizamos las últimas
+                            tecnologías para garantizar la mejor experiencia de usuario.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h3>Apps Móviles</h3>
+                        <p>Desarrollamos aplicaciones móviles nativas e híbridas para iOS y Android. Diseños intuitivos
+                            con funcionalidades avanzadas.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-cloud"></i>
+                        <h3>Cloud Computing</h3>
+                        <p>Migramos tu infraestructura a la nube para mayor escalabilidad, seguridad y eficiencia.
+                            Servicios AWS, Azure y Google Cloud.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-cogs"></i>
+                        <h3>Consultoría IT</h3>
+                        <p>Asesoramiento experto para optimizar tus procesos tecnológicos y tomar decisiones
+                            estratégicas informadas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="productos" class="products">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Productos Destacados</h2>
+                    <p>Nuestras soluciones más innovadoras</p>
+                </div>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <h3>IA Assistant Pro</h3>
+                        <p>Asistente de inteligencia artificial para automatizar procesos empresariales y mejorar la
+                            productividad.</p>
+                        <div class="price">$299/mes</div>
+                        <a href="#" class="btn btn-primary">Más Info</a>
+                    </div>
+                    <div class="product-card">
+                        <h3>SecureNet</h3>
+                        <p>Plataforma de ciberseguridad avanzada con protección en tiempo real contra amenazas
+                            digitales.</p>
+                        <div class="price">$199/mes</div>
+                        <a href="#" class="btn btn-primary">Más Info</a>
+                    </div>
+                    <div class="product-card">
+                        <h3>DataAnalytics 360</h3>
+                        <p>Herramienta completa de análisis de datos con dashboards interactivos y reportes automáticos.
+                        </p>
+                        <div class="price">$399/mes</div>
+                        <a href="#" class="btn btn-primary">Más Info</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3>500+</h3>
+                        <p>Clientes Satisfechos</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>1,200+</h3>
+                        <p>Proyectos Completados</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>15+</h3>
+                        <p>Años de Experiencia</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>25+</h3>
+                        <p>Países Alcanzados</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="blog" class="blog">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Últimas Noticias</h2>
+                    <p>Mantente al día con las últimas tendencias tecnológicas</p>
+                </div>
+                <div class="blog-grid">
+                    <article class="blog-card">
+                        <div class="blog-date">15 Agosto 2025</div>
+                        <div class="blog-content">
+                            <h3>El Futuro de la Inteligencia Artificial</h3>
+                            <p>Exploramos cómo la IA está transformando industrias y qué podemos esperar en los próximos
+                                años...</p>
+                            <a href="#" class="read-more">Leer Más <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-card">
+                        <div class="blog-date">12 Agosto 2025</div>
+                        <div class="blog-content">
+                            <h3>Ciberseguridad en 2025</h3>
+                            <p>Las nuevas amenazas digitales y cómo proteger tu empresa con las mejores prácticas de
+                                seguridad...</p>
+                            <a href="#" class="read-more">Leer Más <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-card">
+                        <div class="blog-date">10 Agosto 2025</div>
+                        <div class="blog-content">
+                            <h3>Cloud Computing: Ventajas y Desafíos</h3>
+                            <p>Analizamos los beneficios de migrar a la nube y cómo superar los obstáculos más
+                                comunes...</p>
+                            <a href="#" class="read-more">Leer Más <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Contáctanos</h2>
+                    <p>¿Tienes un proyecto en mente? Hablemos</p>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Información de Contacto</h3>
+                        <p>Estamos aquí para ayudarte a transformar tus ideas en realidad digital.</p>
+
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>Dirección</strong><br>
+                                123 Tech Street, Ciudad
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <strong>Teléfono</strong><br>
+                                +593 99 999 9999
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>Email</strong><br>
+                                info@techvision.com
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nombre</label>
+                            <input type="text" id="name" name="name" placeholder="Tu nombre" required>
+                            <div class="error-message" id="nameError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                            <div class="error-message" id="emailError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Asunto</label>
+                            <input type="text" id="subject" name="subject" placeholder="¿En qué podemos ayudarte?"
+                                required>
+                            <div class="error-message" id="subjectError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" name="message" placeholder="Cuéntanos más sobre tu proyecto..."
+                                required></textarea>
+                            <div class="error-message" id="messageError"></div>
+                        </div>
+
+                        <button type="submit" class="btn">
+                            <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                        </button>
+                    </form>
+                    <div class="success-message" id="successMessage">
+                        <i class="fas fa-check-circle"></i> Los datos se han enviado correctamente
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+
+                </div>
+                <p>&copy; 2025 TechVision. Todos los derechos reservados.</p>
+                <small>
+                    Realizado por: <b>Génesis Q</b>
+                </small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/validaciones.js"></script>
+ 
 </body>
+
 </html>
